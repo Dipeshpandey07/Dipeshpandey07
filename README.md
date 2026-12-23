@@ -1,7 +1,6 @@
 <img src="assets/banner.svg" width="100%" alt="Dipesh Pandey. I build AI tools that turn messy work into order.">
 
-I'm a Computer Science graduate (2026) building AI automation and full-stack apps. I interned in AI engineering at MAS Solution and front-end development at Bizsity.
-
+I'm a Computer Science graduate (2026) building AI automation and full-stack apps. 
 **Open to AI automation, AI engineering and software roles.** [Email me](mailto:lp009435@gmail.com) or [connect on LinkedIn](https://linkedin.com/in/Dipeshpandey07).
 
 <img src="assets/tools.svg" width="100%" alt="Tools: Python, FastAPI, LangChain, FAISS, Gemini API, TypeScript, React, Next.js, Node.js, MongoDB, Docker">
